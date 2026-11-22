@@ -6,6 +6,8 @@ Host: _Arabidopsis thaliana_
 
 
 
+
+
 **Carotenoid biosynthesis**
 <img width="1327" height="774" alt="image" src="https://github.com/user-attachments/assets/e99bc59e-6b9f-4a8c-b656-e70ae4701943" />
 
