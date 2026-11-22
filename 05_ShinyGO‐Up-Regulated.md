@@ -1,4 +1,6 @@
-Host: _Arabidopsis thaliana_
+**Source:** https://bioinformatics.sdstate.edu/go/
+
+**Host:** _Arabidopsis thaliana_
 
 **Up-Regulated**
 
