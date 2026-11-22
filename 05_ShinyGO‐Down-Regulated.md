@@ -1,4 +1,6 @@
-Host Species: _Arabidopsis thaliana_
+**Source:** https://bioinformatics.sdstate.edu/go/
+
+**Host Species:** _Arabidopsis thaliana_
 
 **Down-Regulated**
 
