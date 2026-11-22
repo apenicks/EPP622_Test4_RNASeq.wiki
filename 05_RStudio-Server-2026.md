@@ -1,4 +1,7 @@
+
+```
 mkdir -p /lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/05_deseq2
+```
 
 Select Interactive Apps → RStudio Server 2026.
 
@@ -127,6 +130,9 @@ down_genes <- sub("^gene-", "", rownames(subset(res_sig, log2FoldChange < -1)))
 writeLines(up_genes, "shinygo_upregulated_3h.txt")
 writeLines(down_genes, "shinygo_downregulated_3h.txt") 
 ```
+
+Plots pane, use the navigation arrows `(← / →)` to review each generated plot and click Export → Save as Image (or Save as PDF) to save local copies.
+
 
 <img width="1181" height="799" alt="image" src="https://github.com/user-attachments/assets/19336af8-6651-4692-8ae3-95ea685306e6" />
 
