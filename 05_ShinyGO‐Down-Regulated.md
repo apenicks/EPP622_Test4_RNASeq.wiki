@@ -4,7 +4,7 @@ Host Species: _Arabidopsis thaliana_
 
 <img width="751" height="201" alt="image" src="https://github.com/user-attachments/assets/140d23df-b444-4ac7-b4f0-05123bf711f1" />
 
-**Sulfur cycle **
+**Sulfur cycle**
 
 <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/d8181554-467b-4836-a60b-08c2fc192014" />
 
@@ -18,7 +18,7 @@ Host Species: _Arabidopsis thaliana_
 
 **Glucosinolate Metabolism**
 
-<img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/0faa5015-3960-46cc-bc2e-85b74e4ef6e3" />
+<img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/e9739270-8103-42ab-9e5c-cf80302598b2" />
 
 **Biosynthesis of Secondary Metabolites**
 
