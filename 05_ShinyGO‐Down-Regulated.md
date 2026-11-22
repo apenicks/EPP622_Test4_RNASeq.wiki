@@ -1,19 +1,25 @@
 Host Species: _Arabidopsis thaliana_
 
 **Down-Regulated**
+
 <img width="751" height="201" alt="image" src="https://github.com/user-attachments/assets/140d23df-b444-4ac7-b4f0-05123bf711f1" />
 
 **Sulfur cycle **
+
 <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/d8181554-467b-4836-a60b-08c2fc192014" />
 
 **Flavonoid Biosynthesis**
+
 <img width="1431" height="1010" alt="image" src="https://github.com/user-attachments/assets/312b78fa-7101-4383-abbd-fa94e4a9366e" />
 
 **Sulfur Metabolism**
+
 <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/0732800c-96f7-4cd9-b4e3-872f4cd51ab9" />
 
 **Glucosinolate Metabolism**
+
 <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/0faa5015-3960-46cc-bc2e-85b74e4ef6e3" />
 
 **Biosynthesis of Secondary Metabolites**
+
 <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/4d88b447-fd9a-4264-bd6f-18044954ce31" />
