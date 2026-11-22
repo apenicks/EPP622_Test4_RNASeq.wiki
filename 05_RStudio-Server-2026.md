@@ -1,0 +1,134 @@
+mkdir -p /lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/05_deseq2
+
+Select Interactive Apps → RStudio Server 2026.
+
+Configure the session parameters:
+
+Account: ISAAC-UTK0505
+
+Partition: short
+
+QOS: short
+
+Hours: 3
+
+Cores: 4
+
+Working directory: /lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/05_deseq2
+
+Launch
+
+File → New File → R Script
+
+'''
+# Load pre-installed class packages
+.libPaths(c("/lustre/isaac24/proj/UTK0505/module4_rnaseq_data/R"))
+library(tidyverse)
+library(tximport)
+library(GenomicFeatures)
+library(txdbmaker)
+library(pheatmap)
+library(DESeq2)
+library(apeglm)
+library(EnhancedVolcano)
+library(ggpubr)
+
+# Verify and set working directory
+setwd("/lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/05_deseq2")
+getwd()
+
+# Locate featureCounts output tables
+count_files <- list.files("../04_FeatureCounts", pattern = "\\.counts\\.txt$",
+                          full.names = TRUE)
+count_files
+
+# Extract sample names and construct integer count matrix
+sample_names <- gsub("\\.counts\\.txt$", "", basename(count_files))
+
+count_list <- lapply(count_files, function(f) {
+  tab <- read.table(f, header = TRUE, sep = "\t", row.names = 1,
+                    comment.char = "#", check.names = FALSE)
+  tab[[ncol(tab)]]
+})
+
+count_matrix <- as.data.frame(count_list)
+colnames(count_matrix) <- sample_names
+
+gene_ids <- rownames(read.table(count_files[1], header = TRUE, sep = "\t",
+                                row.names = 1, comment.char = "#",
+                                check.names = FALSE))
+rownames(count_matrix) <- gene_ids
+count_matrix[] <- lapply(count_matrix, as.integer)
+
+# Construct sample metadata table (0h reference vs. 3h treatment)
+samples <- data.frame(
+  sample_id = sample_names,
+  time      = sub("^Col_(0h|3h)_rep[0-9]+$", "\\1", sample_names),
+  replicate = sub("^Col_(0h|3h)_rep([0-9]+)$", "\\2", sample_names)
+)
+samples$time      <- factor(samples$time, levels = c("0h", "3h"))
+samples$replicate <- factor(samples$replicate)
+stopifnot(all(samples$sample_id == colnames(count_matrix)))
+
+# Build DESeqDataSet and run differential expression testing
+dds <- DESeqDataSetFromMatrix(
+  countData = count_matrix,
+  colData   = samples,
+  design    = ~ time
+)
+dds <- DESeq(dds)
+
+# Plot dispersion estimates
+plotDispEsts(dds)
+
+# Extract and save full results table
+res <- results(dds)
+summary(res)
+
+res_ord <- res[order(res$padj, -abs(res$log2FoldChange)), ]
+write.csv(res_ord, file = "star_featurecounts_results.csv")
+
+# Variance stabilizing transformation and PCA plot
+vsd <- vst(dds)
+plotPCA(vsd, intgroup = c("time"))
+
+# MA plots (3h vs. 0h and 0h vs. 3h contrasts)
+res_time <- results(dds, alpha = 0.05, contrast = c("time", "3h", "0h"))
+plotMA(res_time, ylim = c(-12, 12))
+
+res_time_rev <- results(dds, alpha = 0.05, contrast = c("time", "0h", "3h"))
+plotMA(res_time_rev, ylim = c(-12, 12))
+
+# Filter and export significant DEGs (padj < 0.05)
+res_sig <- as.data.frame(res[which(res$padj < 0.05), ])
+res_sig <- res_sig[order(res_sig$padj, -abs(res_sig$log2FoldChange)), ]
+write.csv(res_sig, file = "star_featurecounts_sig_results.csv")
+
+# Volcano plot
+EnhancedVolcano(res, x = "log2FoldChange",
+                lab = row.names(res),
+                pCutoff = 1e-100,
+                FCcutoff = 2,
+                y = "padj")
+
+# Normalized count plot for target cold-response gene (AT4G25480)
+plotCounts(dds, gene = "gene-AT4G25480", intgroup = "time")
+
+# Clustered heatmap of top 20 DEGs
+mat <- assay(vsd)[head(order(-abs(res$log2FoldChange)), 20), ]
+mat <- mat - rowMeans(mat)
+mat <- data.frame(mat)
+pheatmap(mat, cluster_rows = TRUE, show_rownames = TRUE, cluster_cols = TRUE)
+
+# Export formatted Arabidopsis AGI locus IDs (padj < 0.05 & |log2FC| > 1) for ShinyGO
+up_genes   <- sub("^gene-", "", rownames(subset(res_sig, log2FoldChange > 1)))
+down_genes <- sub("^gene-", "", rownames(subset(res_sig, log2FoldChange < -1)))
+
+writeLines(up_genes, "shinygo_upregulated_3h.txt")
+writeLines(down_genes, "shinygo_downregulated_3h.txt") 
+'''
+
+<img width="1181" height="799" alt="image" src="https://github.com/user-attachments/assets/19336af8-6651-4692-8ae3-95ea685306e6" />
+
+
+<img width="1134" height="729" alt="image" src="https://github.com/user-attachments/assets/e22aaaaa-d249-4fea-83a7-2fe808160193" />
