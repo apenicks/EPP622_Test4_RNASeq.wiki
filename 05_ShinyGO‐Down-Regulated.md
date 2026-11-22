@@ -18,7 +18,7 @@ Host Species: _Arabidopsis thaliana_
 
 **Glucosinolate Metabolism**
 
-<img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/e9739270-8103-42ab-9e5c-cf80302598b2" />
+<img width="1022" height="789" alt="image" src="https://github.com/user-attachments/assets/fead0382-8219-4b8d-90bf-2e71c7148527" />
 
 **Biosynthesis of Secondary Metabolites**
 
