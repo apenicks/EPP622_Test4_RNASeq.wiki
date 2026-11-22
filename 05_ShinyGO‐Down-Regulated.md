@@ -6,7 +6,7 @@ Host Species: _Arabidopsis thaliana_
 
 **Sulfur cycle**
 
-<img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/d8181554-467b-4836-a60b-08c2fc192014" />
+<img width="720" height="805" alt="image" src="https://github.com/user-attachments/assets/e38de39b-b95b-4332-acac-dff00c9cd855" />
 
 **Flavonoid Biosynthesis**
 
