@@ -1,4 +1,4 @@
-###Read Alignment (STAR) and Gene Quantification (featureCounts)
+# Read Alignment (STAR) and Gene Quantification (featureCounts)
 
 ***1.) Set up a working directory***
 
@@ -51,7 +51,7 @@ squeue --me
 ```
 
 
-###Align Paired-End Reads with STAR
+# Align Paired-End Reads with STAR
 
 
 *** 4.) Create and open the alignment Slurm script inside 03_star***
