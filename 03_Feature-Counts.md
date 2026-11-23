@@ -85,3 +85,5 @@ In this step, `featureCounts` (from the `subread` package) converts the STAR-ali
 ***featureCounts***
 <img width="1086" height="309" alt="image" src="https://github.com/user-attachments/assets/e244d391-f216-4ff2-94e2-c63b2c01599e" />
 
+
+These MultiQC charts summarize the **featureCounts read quantification** across all six *Arabidopsis thaliana* samples (`Col_0h` and `Col_3h`, three replicates each), showing that **96.2%–96.5% of aligned reads** were cleanly assigned to annotated genes. In the stacked bar chart, roughly **48M–55M individual mates/reads per library** fall into the **Assigned** category (blue), while the remaining ~3.5%–3.8% are discarded due to **Unassigned: Multi Mapping** (red), **Unassigned: No Features** (dark gray, intergenic/intronic), or **Unassigned: Ambiguity** (orange, overlapping genes). These exceptionally high and consistent assignment rates across all replicates confirm clean mRNA library preparation with negligible genomic DNA contamination, providing reliable gene-level counts for `DESeq2`.
