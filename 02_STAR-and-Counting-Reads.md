@@ -54,7 +54,7 @@ squeue --me
 # Align Paired-End Reads with STAR
 
 
-*** 4.) Create and open the alignment Slurm script inside 03_star***
+***4.) Create and open the alignment Slurm script inside 03_star***
 ```
 vi star_map.sh
 ```
