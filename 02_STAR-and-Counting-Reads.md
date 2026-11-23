@@ -52,7 +52,7 @@ squeue --me
 
 ***Output file path-*** /lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/03_star/Star_index/Star_index
 
-In this phase of the RNA-seq workflow, raw sequencing reads are mapped back to the _Arabidopsis thaliana_ reference genome to determine where they originated and how actively each gene is expressed. First, the reference genome and its gene annotations are indexed so STAR can rapidly align the spliced RNA-seq reads across exon-exon junctions into sorted BAM alignment files. Next, featureCounts scans those aligned BAM files against the reference annotation `genomic_modified.gff` to tally how many paired-end read fragments map to each gene, generating the raw count matrices required for downstream statistical testing in `DESeq2`.
+In this phase of the RNA-seq workflow, raw sequencing reads are mapped back to the _Arabidopsis thaliana_ reference genome to determine where they originated and how actively each gene is expressed. First, the reference genome and its gene annotations are indexed so STAR can rapidly align the spliced RNA-seq reads across exon-exon junctions into sorted BAM alignment files. Next, featureCounts scans those aligned BAM files against the reference annotation `genomic_modified.gff` to tally how many paired-end read fragments map to each gene, generating the raw count matrices required for downstream statistical testing in `DESeq2`. 
 
 # Align Paired-End Reads with STAR
 
