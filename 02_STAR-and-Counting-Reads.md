@@ -106,7 +106,7 @@ sbatch star_map.sh
 squeue --me
 ```
 
-***5.)Run MultiQC-***
+***6.)Run MultiQC-***
 ```
 multiqc .
 ```
