@@ -1,4 +1,4 @@
-***1.) Set up a working directory
+***1.) Set up a working directory***
 
 ```
 cd /lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq
@@ -6,6 +6,12 @@ mkdir -p 01_multiqc
 cd 01_multiqc
 ```
 
+Create a slurm script
+```
+vi multiqc.sh
+```
+
+Utilize the text below in the vim text editor for the slurm script-
 ```
 #!/bin/bash
 #SBATCH --job-name=fastqc
