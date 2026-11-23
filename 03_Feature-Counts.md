@@ -64,3 +64,6 @@ squeue --me
 ```
 multiqc .
 ```
+
+**Gene Quantification (`featureCounts`)**
+In this step, `featureCounts` (from the `subread` package) converts the STAR-aligned BAM files into raw gene-level expression counts for each sample. Using a Slurm batch script, the tool compares the coordinate-sorted paired-end alignments against the *Arabidopsis thaliana* reference genome annotation (`genomic_modified.gff`) in strand-specific mode (`-s 2`), tallying how many read fragments map to each annotated gene ID and outputting individual count tables (`.counts.txt`) and MultiQC summary logs for downstream DESeq2 analysis.
