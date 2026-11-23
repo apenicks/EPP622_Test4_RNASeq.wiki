@@ -1,3 +1,4 @@
+RStudio was needed to run DESeq2, which normalizes those counts for sequencing depth and performs statistical tests to identify which genes changed significantly between 0h and 3h. It also provides an interactive workspace to generate figures (like heatmaps and count plots) and export clean gene lists for ShinyGO.
 
 **1.) Make a new directory for DeSEQ2**
 ```
