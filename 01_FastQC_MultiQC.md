@@ -64,3 +64,7 @@ The html was secure copied to my Downloads directory on a seperate window onmy p
 <img width="1096" height="432" alt="image" src="https://github.com/user-attachments/assets/4c0fa3a0-426a-49c0-b757-49301e7cf763" />
 
 
+***Explanation***
+The MultiQC report confirms high quality and consistency across all 12 paired-end FASTQ files (_1 and _2 reads for the six 0h and 3h replicates). All samples show uniform sequencing depth (24.9M to 28.5M read pairs per library with identical forward and reverse counts) and a consistent 46.0% GC content, ruling out sample contamination or truncated files. While sequence duplication rates appear elevated (~52–69%), this is normal for RNA-seq libraries due to abundant transcripts rather than poor sequencing quality.   
+
+
