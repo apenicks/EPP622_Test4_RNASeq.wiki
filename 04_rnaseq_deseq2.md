@@ -10,5 +10,10 @@ scp 'apenicks@login1.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/apenicks/module4
 mkdir -p /lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/05_deseq2
 ```
 
+***2.) Activate a Conda Environment***
+```
+conda activate rnaseq
+```
+
 
 
