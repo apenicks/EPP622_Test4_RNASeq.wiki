@@ -113,3 +113,23 @@ multiqc .
 
 
 To map the sequencing libraries, a Slurm batch script loops through each sample's forward (_1.fastq.gz) and reverse (_2.fastq.gz) paired-end FASTQ files and aligns them simultaneously against the pre-built TAIR10.1 genome index. Because holding the Arabidopsis genome index in memory requires substantial RAM, decompressing the gzipped reads on the fly `--readFilesCommand zcat` and outputting coordinate-sorted alignment files `.Aligned.sortedByCoord.out.bam` alongside mapping summary logs `.Log.final.out` for `MultiQC` review.
+
+***General Statistics***
+<img width="881" height="224" alt="image" src="https://github.com/user-attachments/assets/c159b37d-d5d7-4669-8b6c-056c8a45347f" />
+
+
+***STAR Summary Statistics***
+
+| Sample Name | Total reads | Aligned | Uniq aligned | Avg. mapped len | Annotated splices | Mismatch rate | Del rate | Del len | Ins rate | Ins len |
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| 26.0M | 98.5% | 97.4% | 287.2bp | 25.2M | 0.2% | 0.0% | 1.5bp | 0.0% | 1.3bp |
+| 26.4M | 98.4% | 97.3% | 287.7bp | 25.5M | 0.1% | 0.0% | 1.5bp | 0.0% | 1.3bp |
+| 24.9M | 98.4% | 97.3% | 287.8bp | 24.0M | 0.2% | 0.0% | 1.5bp | 0.0% | 1.2bp |
+| 26.9M | 98.4% | 97.3% | 287.1bp | 24.7M | 0.2% | 0.0% | 1.5bp | 0.0% | 1.2bp |
+| 28.5M | 98.5% | 97.5% | 288.5bp | 26.5M | 0.2% | 0.0% | 1.5bp | 0.0% | 1.3bp |
+| 25.1M | 98.4% | 97.3% | 287.5bp | 23.0M | 0.2% | 0.0% | 1.5bp | 0.0% | 1.3bp |
+
+***Alignment Scores***
+<img width="1090" height="311" alt="image" src="https://github.com/user-attachments/assets/a8aa5916-eed4-4fa4-a614-058717d9fc62" />
+
+
