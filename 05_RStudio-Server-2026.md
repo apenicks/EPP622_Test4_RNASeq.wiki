@@ -1,11 +1,6 @@
 RStudio was needed to run DESeq2, which normalizes those counts for sequencing depth and performs statistical tests to identify which genes changed significantly between 0h and 3h. It also provides an interactive workspace to generate figures (like heatmaps and count plots) and export clean gene lists for ShinyGO.
 
-**1.) Make a new directory for DeSEQ2**
-```
-mkdir -p /lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/05_deseq2
-```
-
-**2.) Open RStudio through UTK Open OnDemand**
+**1.) Open RStudio through UTK Open OnDemand**
 
 `https://login2.isaac.utk.edu/pun/sys/dashboard/`
 
@@ -25,7 +20,7 @@ Cores: 4
 
 **Working directory:** `/lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/05_deseq2`
 
-Launch
+***2.) Launch***
 
 File → New File → R Script
 
