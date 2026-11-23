@@ -44,7 +44,7 @@ The html pathway: `/lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/02_
 The html was secure copied to my Downloads directory on a seperate window onmy personal laptop.
 `scp apenicks@login.isaac.utk.edu:/lustre/isaac24/proj/UTK0505/apenicks/module4_test_rnaseq/02_multiqc_data/multiqc_report.html ~/Downloads/`
 
-
+***General Statistics***
 | Sample Name | Dups | GC | Seqs |
 | -- | -- | -- | -- |
 | Col_0h_rep1_1 | 56.5% | 46.0% | 26.0M |
@@ -59,5 +59,8 @@ The html was secure copied to my Downloads directory on a seperate window onmy p
 | Col_3h_rep2_2 | 69.1% | 46.0% | 28.5M |
 | Col_3h_rep3_1 | 52.5% | 46.0% | 25.1M |
 | Col_3h_rep3_2 |67.6% | 46.0% | 25.1M |
+
+***Sequence Counts***
+<img width="1096" height="432" alt="image" src="https://github.com/user-attachments/assets/4c0fa3a0-426a-49c0-b757-49301e7cf763" />
 
 
