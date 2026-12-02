@@ -152,7 +152,9 @@ This volcano plot shows how 33,245 plant genes respond after 3 hours of cold exp
 
 **MA Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/515562d9-da8c-4807-8c22-27b9f0041896" />
+This MA plot compares how active each gene is overall against how much its activity changed between normal room temperature and 3 hours of cold stress. Each dot represents a single plant gene: dots further to the right are genes that are naturally more active, while dots further above or below the middle line changed the most. The blue dots highlight genes with statistically reliable shifts—showing that already-active genes need only a small change to stand out, whereas low-activity genes on the left need a massive jump to rise above background noise (with the blue cloud below the line representing genes strongly turned up during cold exposure).   
 
 **Disperson Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/896eb6a9-e09a-4b65-a93e-87e43676c3a0" />
+
 
