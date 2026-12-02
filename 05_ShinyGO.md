@@ -1,6 +1,6 @@
 **1.)** Follow `https://bioinformatics.sdstate.edu/go/`
 
-**2.)** Set Species to Arabidopsis thaliana and keep FDR cutoff at 0.05
+**2.)** Set Species to _Arabidopsis thaliana_ and keep FDR cutoff at 0.05
 
 **3.)** Copy all AGI locus IDs from `shinygo_upregulated_3h.txt`, paste them into the input box, and click Submit.
 
@@ -21,4 +21,4 @@
 | **Down-Regulated** (log₂FC <  -1) | Glucosinolate biosynthesis | 4 / 26 | 11.1 | 5.2E-03 | Suppression of sulfur-rich defense metabolites |
 | **Down-Regulated** (log₂FC <  -1) | Biosynthesis of secondary metabolites | 37 / 1339 | 2.0 | 9.1E-04 | Broad shift away from specialized metabolite production |
 
-This table compares the top biological pathways significantly turned up or down in _Arabidopsis thaliana_ after 3 hours. Stress-response, defense, and hormone-signaling pathways—including carotenoid biosynthesis, plant-pathogen interaction, and MAPK signaling—were upregulated, while secondary metabolite pathways like sulfur metabolism, glucosinolate biosynthesis, and flavonoid biosynthesis were downregulated. Together, these shifts highlight a clear resource trade-off as the plant pauses specialized metabolite production to prioritize rapid stress signaling.
+This table compares the top biological pathways significantly turned up or down in _Arabidopsis thaliana_ after 3 hours of cold exposure. Stress-response, defense, and hormone-signaling pathways (such as carotenoid biosynthesis, plant-pathogen interaction, and MAPK signaling) were upregulated, while secondary metabolite pathways like sulfur metabolism, glucosinolate biosynthesis, and flavonoid biosynthesis were downregulated. Overall, the plant appears to pause specialized metabolite production in order to prioritize rapid stress signaling.
