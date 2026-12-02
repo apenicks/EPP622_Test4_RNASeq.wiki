@@ -156,5 +156,6 @@ This MA plot compares how active each gene is overall against how much its activ
 
 **Disperson Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/896eb6a9-e09a-4b65-a93e-87e43676c3a0" />
+This dispersion plot shows how DESeq2 models biological variability (dispersion) across gene expression levels (mean normalized counts) to prevent false positives in differential expression testing. Each black dot represents a single plant gene's raw variance estimate across biological replicates—lowly expressed genes on the left exhibit higher, noisier variance, whereas highly expressed genes on the right remain far more consistent. The red curve tracks the fitted mean-dispersion trend across the transcriptome, and the blue dots represent the final empirical Bayes "shrunken" estimates used in statistical testing, which pull noisy raw estimates toward the trend line while preserving genuinely high-variance outliers (blue-circled dots above the curve) so they are not misclassified as significant hits.   
 
 
