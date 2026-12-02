@@ -138,24 +138,19 @@ Plots pane, use the navigation arrows `(← / →)` to review each generated plo
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/75b3a00d-0888-40b5-9d8b-22ff2a8f42f4" />
 This heatmap shows the top 20 genes with the biggest expression changes between 0h and 3h. The sample tree at the top cleanly groups the three 3h samples on the left and the three 0h samples on the right, showing consistent results across replicates. Most of these top genes shift from low expression (blue) at 0h to high expression (red/orange) at 3h, led by key _Arabidopsis_ stress-response genes (CBF1, CBF2, and DREB1A/CBF3).   
 
-
-
 **Single-Gene Normalized Count Plot**
 <img width="1134" height="729" alt="image" src="https://github.com/user-attachments/assets/e22aaaaa-d249-4fea-83a7-2fe808160193" />
 This plot shows the normalized expression levels of a single gene, gene-AT4G25480 (DREB1A/CBF3), across the 0h and 3h sample groups. At 0h, all three biological replicates have very low read counts (roughly 10 to 45 normalized counts), whereas at 3h, expression jumps dramatically and tightly clusters above 15,000 normalized counts on a logarithmic scale. This confirms that AT4G25480 is strongly and consistently turned on after 3 hours.   
 
-
 **Volcano Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/3d3392de-65dd-402e-8c08-6457dfb11578" />
-This volcano plot shows how 33,245 plant genes respond after 3 hours of cold exposure compared to normal room temperature. Each dot represents a single gene: dots further to the right increased in activity during cold stress, dots further to the left decreased, and dots higher up represent results we can be most statistically confident in. The dense spray of red dots rising sharply on the right highlights the top "standout" genes, showing that when exposed to cold, the plant rapidly turns on a large wave of protective genes rather than shutting genes down.
-
+The volcano plot compares 3 hours of cold stress to the 0-hour room-temperature control across all 33,245 Arabidopsis genes and shows a massive activation of cold-response transcripts. Genes further to the right increased in expression, genes to the left decreased, and points higher up on the y-axis carry the strongest statistical confidence. The dense cluster of red points rising on the right marks our top significant hits, confirming that short-term cold exposure triggers a broad wave of protective gene activation rather than widespread repression.
 
 **MA Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/515562d9-da8c-4807-8c22-27b9f0041896" />
-This MA plot compares how active each gene is overall against how much its activity changed between normal room temperature and 3 hours of cold stress. Each dot represents a single plant gene: dots further to the right are genes that are naturally more active, while dots further above or below the middle line changed the most. The blue dots highlight genes with statistically reliable shifts—showing that already-active genes need only a small change to stand out, whereas low-activity genes on the left need a massive jump to rise above background noise (with the blue cloud below the line representing genes strongly turned up during cold exposure).   
+Plotting average gene expression against fold change illustrates how baseline transcript abundance affects statistical detection between the 0-hour and 3-hour timepoints. Highly expressed genes on the right require only a modest shift to reach significance (blue dots), whereas low-abundance genes on the left need a much larger fold change to stand out from background noise. Because this plot uses the 0h vs. 3h contrast direction, the large cluster of blue points below the zero line corresponds to genes strongly upregulated during cold stress.
 
 **Disperson Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/896eb6a9-e09a-4b65-a93e-87e43676c3a0" />
-This dispersion plot shows how `DESeq2` models biological variability (dispersion) across gene expression levels (mean normalized counts) to prevent false positives in differential expression testing. Each black dot represents a single plant gene's raw variance estimate across biological replicates—lowly expressed genes on the left exhibit higher, noisier variance, whereas highly expressed genes on the right remain far more consistent. The red curve tracks the fitted mean-dispersion trend across the transcriptome, and the blue dots represent the final empirical Bayes "shrunken" estimates used in statistical testing, which pull noisy raw estimates toward the trend line while preserving genuinely high-variance outliers (blue-circled dots above the curve) so they are not misclassified as significant hits.   
-
+This dispersion plot shows how `DESeq2` models gene-level biological variability across expression levels to keep noisy replicates from triggering false positives. Lowly expressed genes on the left show wide raw variance estimates (black dots), while highly expressed genes on the right remain much more consistent. The red curve tracks the fitted mean dispersion trend across the dataset, and the blue points show the final shrunken estimates used for testing, pulling noisy values toward the trend line while keeping true high-variance outliers.
 
