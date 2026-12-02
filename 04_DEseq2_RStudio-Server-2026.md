@@ -144,8 +144,11 @@ This heatmap shows the top 20 genes with the biggest expression changes between 
 <img width="1134" height="729" alt="image" src="https://github.com/user-attachments/assets/e22aaaaa-d249-4fea-83a7-2fe808160193" />
 This plot shows the normalized expression levels of a single gene, gene-AT4G25480 (DREB1A/CBF3), across the 0h and 3h sample groups. At 0h, all three biological replicates have very low read counts (roughly 10 to 45 normalized counts), whereas at 3h, expression jumps dramatically and tightly clusters above 15,000 normalized counts on a logarithmic scale. This confirms that AT4G25480 is strongly and consistently turned on after 3 hours.   
 
+
 **Volcano Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/3d3392de-65dd-402e-8c08-6457dfb11578" />
+This volcano plot shows how 33,245 plant genes respond after 3 hours of cold exposure compared to normal room temperature. Each dot represents a single gene: dots further to the right increased in activity during cold stress, dots further to the left decreased, and dots higher up represent results we can be most statistically confident in. The dense spray of red dots rising sharply on the right highlights the top "standout" genes, showing that when exposed to cold, the plant rapidly turns on a large wave of protective genes rather than shutting genes down.
+
 
 **MA Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/515562d9-da8c-4807-8c22-27b9f0041896" />
