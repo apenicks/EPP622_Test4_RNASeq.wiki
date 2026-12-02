@@ -147,7 +147,7 @@ This plot shows the normalized expression levels of a single gene, gene-AT4G2548
 **Volcano Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/3d3392de-65dd-402e-8c08-6457dfb11578" />
 
-
+**MA Plot**
 <img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/515562d9-da8c-4807-8c22-27b9f0041896" />
 
 **Disperson Plot**
