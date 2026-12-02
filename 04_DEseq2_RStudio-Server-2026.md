@@ -135,7 +135,7 @@ writeLines(down_genes, "shinygo_downregulated_3h.txt")
 Plots pane, use the navigation arrows `(← / →)` to review each generated plot and click Export → Save as Image (or Save as PDF) to save local copies.
 
 **Heatmap**
-<img width="1181" height="799" alt="image" src="https://github.com/user-attachments/assets/19336af8-6651-4692-8ae3-95ea685306e6" />
+<img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/75b3a00d-0888-40b5-9d8b-22ff2a8f42f4" />
 This heatmap shows the top 20 genes with the biggest expression changes between 0h and 3h. The sample tree at the top cleanly groups the three 3h samples on the left and the three 0h samples on the right, showing consistent results across replicates. Most of these top genes shift from low expression (blue) at 0h to high expression (red/orange) at 3h, led by key _Arabidopsis_ stress-response genes (CBF1, CBF2, and DREB1A/CBF3).   
 
 
@@ -143,3 +143,13 @@ This heatmap shows the top 20 genes with the biggest expression changes between 
 **Single-Gene Normalized Count Plot**
 <img width="1134" height="729" alt="image" src="https://github.com/user-attachments/assets/e22aaaaa-d249-4fea-83a7-2fe808160193" />
 This plot shows the normalized expression levels of a single gene, gene-AT4G25480 (DREB1A/CBF3), across the 0h and 3h sample groups. At 0h, all three biological replicates have very low read counts (roughly 10 to 45 normalized counts), whereas at 3h, expression jumps dramatically and tightly clusters above 15,000 normalized counts on a logarithmic scale. This confirms that AT4G25480 is strongly and consistently turned on after 3 hours.   
+
+**Volcano Plot**
+<img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/3d3392de-65dd-402e-8c08-6457dfb11578" />
+
+
+<img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/515562d9-da8c-4807-8c22-27b9f0041896" />
+
+
+<img width="1001" height="624" alt="image" src="https://github.com/user-attachments/assets/896eb6a9-e09a-4b65-a93e-87e43676c3a0" />
+
