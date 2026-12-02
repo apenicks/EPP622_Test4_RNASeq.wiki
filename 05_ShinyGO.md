@@ -10,7 +10,7 @@
 
 | Direction (3h vs. 0h) | Top Enriched KEGG Pathways | nGenes / Pathway Genes | Fold Enrichment | Enrichment FDR | Biological Interpretation |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **Up-Regulated** ($\log_2\text{FC} > 1$) | Carotenoid biosynthesis | 6 / 32 | 5.1 | 1.6E-02 | Abscisic acid (ABA) stress hormone precursor synthesis |
+| **Up-Regulated** (log₂FC > 1) | Carotenoid biosynthesis | 6 / 32 | 5.1 | 1.6E-02 | Abscisic acid (ABA) stress hormone precursor synthesis |
 | **Up-Regulated** ($\log_2\text{FC} > 1$) | Circadian rhythm - plant | 7 / 43 | 4.5 | 1.6E-02 | Timepoint shift and circadian gating of cold/stress regulators |
 | **Up-Regulated** ($\log_2\text{FC} > 1$) | Plant-pathogen interaction | 23 / 216 | 2.9 | 3.3E-04 | Rapid calcium and defense signaling activation |
 | **Up-Regulated** ($\log_2\text{FC} > 1$) | MAPK signaling pathway - plant | 13 / 146 | 2.4 | 3.8E-02 | Early kinase stress-response cascade |
