@@ -118,11 +118,11 @@ EnhancedVolcano(res, x = "log2FoldChange",
 # Normalized count plot for target cold-response gene (AT4G25480)
 plotCounts(dds, gene = "gene-AT4G25480", intgroup = "time")
 
-# Clustered heatmap of top 20 DEGs
-mat <- assay(vsd)[head(order(-abs(res$log2FoldChange)), 20), ]
+# create a heatmap using the vst object from above (top 20 genes based on log2foldChange)
+top_genes <- rownames(res_sig)[head(order(res_sig$padj, -abs(res_sig$log2FoldChange)), 20)]
+mat <- assay(vsd)[top_genes, ]
 mat <- mat - rowMeans(mat)
 mat <- data.frame(mat)
-pheatmap(mat, cluster_rows = TRUE, show_rownames = TRUE, cluster_cols = TRUE)
 
 # Export formatted Arabidopsis AGI locus IDs (padj < 0.05 & |log2FC| > 1) for ShinyGO
 up_genes   <- sub("^gene-", "", rownames(subset(res_sig, log2FoldChange > 1)))
